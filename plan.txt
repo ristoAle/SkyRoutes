@@ -1,0 +1,47 @@
+SkyRoutes
+---------------------
+
+App.jsx
+    Set up React Router routes:
+        /                       Home page
+        /commercial             All commercial aircraft
+        /commercial/:category   Boeing or Airbus
+        /business               Business jets
+        /about                  About page
+
+    Use Layout:
+        Header
+        Navigation
+        Outlet
+        Footer
+
+
+NAVIGATION
+-----------------------
+        submenu state defaults to false
+
+        Click Commercial:
+            go to /commercial
+            open or close submenu
+
+        Click Boeing or Airbus:
+            go to selected subroute
+            close submenu
+
+        Click other menu links:
+            go to selected page
+            close submenu
+
+COMMERCIAL PAGE
+--------------------------------
+    use params 
+
+    if (category)
+        filter commercialCards by category
+
+    if no category
+        show all commercialCards
+
+    title:
+        category exists = show category name
+        no category = show COMMERCIAL
